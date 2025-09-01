@@ -205,3 +205,6 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Credenciais e arquivos sensíveis
+PRPs/exemplos/credencias.txt
