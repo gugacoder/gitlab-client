@@ -208,3 +208,4 @@ __marimo__/
 
 # Credenciais e arquivos sensíveis
 PRPs/exemplos/credencias.txt
+.tmp/
