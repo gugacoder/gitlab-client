@@ -131,3 +131,7 @@ The implementation covers GitLab's REST API v4 with emphasis on:
 - Detailed specifications in `PRPs/01-gitlab-client-core.md`
 - All artifacts must be in English despite Portuguese planning docs
 - Focus on defensive security practices - no malicious code assistance
+
+---
+
+**NÃO GERE SCRIPTS E RECURSOS TEMPORÁRIOS OU PARA TESTES NA ESTRUTURA DE PASTAS DO PROJETO, USE A PASTA ./tmp PRA ESSE FIM**
