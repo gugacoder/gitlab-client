@@ -1,0 +1,18 @@
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-mock>=3.8.0
+responses>=0.22.0
+
+# Code Quality
+black>=22.0.0
+isort>=5.10.0
+flake8>=5.0.0
+mypy>=0.991
+
+# Type hints
+types-requests>=2.28.0
+
+# Core dependencies
+requests>=2.28.0
+urllib3>=1.26.0

@@ -188,21 +188,21 @@ python -m mypy gitlab/
 
 ## Checklist de Execução
 
-- [ ] Create project directory structure (`gitlab/`, `tests/`)
-- [ ] Setup testing framework with pytest and coverage tools
-- [ ] Write initial test cases for authentication and connection (TDD)
-- [ ] Implement base GitLabClient class with session management
-- [ ] Add authentication mechanism with PRIVATE-TOKEN header
-- [ ] Write tests for Projects API endpoints
-- [ ] Implement Projects API methods (list, get, create, update, delete)
-- [ ] Write tests for Repository Files API
-- [ ] Implement Repository Files API methods
-- [ ] Write tests for Users API
-- [ ] Implement Users API methods
+- [x] Create project directory structure (`gitlab/`, `tests/`)
+- [x] Setup testing framework with pytest and coverage tools
+- [x] Write initial test cases for authentication and connection (TDD)
+- [x] Implement base GitLabClient class with session management
+- [x] Add authentication mechanism with PRIVATE-TOKEN header
+- [x] Write tests for Projects API endpoints
+- [x] Implement Projects API methods (list, get, create, update, delete)
+- [x] Write tests for Repository Files API
+- [x] Implement Repository Files API methods
+- [x] Write tests for Users API
+- [x] Implement Users API methods
 - [ ] Write tests for universal pagination system
 - [ ] Implement offset and keyset pagination support
 - [ ] Write tests for error handling scenarios
-- [ ] Implement comprehensive exception hierarchy
+- [x] Implement comprehensive exception hierarchy
 - [ ] Write tests for Groups API
 - [ ] Implement Groups API methods
 - [ ] Write tests for Issues API
